@@ -5,9 +5,12 @@
 }
 
 .main-nav ul {
-    display: flex;
-    justify-content: space-between;
-    gap: 24px;
+    margin: 0;
+    padding: 0;
+    /* this kills secret margins/padding browsers add to lists */
+    display: flex; 
+    /* forces onto one row */
+    gap: 24px
 }
 /* Mind the gap! It spaces the words */
 
@@ -18,23 +21,39 @@
 /* this changed nav text color */
 
 .site-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 20px;
+    width: 100%;
+    padding: 15px 0px;
+    /* gives some breathing room from top and bottom */
     background-color: #1F2937;
 }
 
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    /* pushes logo left and nav links right */
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    /* centers block on the screen */
+    padding: 0 24px;
+    /* safety margin */
+}
+
+.logo {
+    display: block;
+    /* removes a weird hidden 4px block gap browsers put under */
+}
+
 .hero-content {
-    background-color: #1F2937;
-    padding-top: 1px;
     color: white;
     font-family: Roboto, sans-serif;
     gap: 40px;
     display: flex;
     margin: 0 auto;
     align-items: center;
-    justify-content: space-between
+    justify-content: space-between;
+    padding: 0 24px;
+    max-width: 1000px
 }
 /* padding top removed the break between this section and nav, 
 but caused white lines to appear on the edges; margin auto centers the container
@@ -49,38 +68,64 @@ body {
 
 .hero-content button {
     background-color: #3882F6;
-    color: white
+    color: white;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
 }
 
 .hero {
-    padding 50px 20px;
+    width: 100%;
+    padding: 60px 0px;
+    background-color: #1F2937
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
 }
 
 .hero-text {
-    display: flex;
-    flex-direction:column;
-    align-items: flex-start;
-    gap:16px
+    color: white;
+    max-width: 450px;
 }
 
 .hero-text h1 {
     font-size: 48px;
     font-weight: 800;
-    color: #F9FAF8
+    color: #F9FAF8;
+    margin: 0 0 8px 0;
 }
 
 .hero-text p {
     color: #E5E7Eb;
-    font-size: 18px
+    font-size: 18px;
+    margin: 0 0 24px 0;
 }
 
 .card-container {
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
     flex-wrap: wrap;
     gap: 30px;
-    padding: 0 20px
+    padding: 0 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 48px
+}
+
+.card {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    max-width: 200px
 }
 
 .random-info h2 {
@@ -88,9 +133,17 @@ body {
     justify-content: center;
     align-items: center;
     font-size: 36px;
-    weight: 900;
+    font-weight: bold;
     color: #1F2937;
-    font-family: roboto, sans-serif
+    font-family: roboto, sans-serif;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.card figcaption {
+    margin-top: 8px;
+    color: #4B5563;
+    font-family: 'roboto', sans-serif
 }
 
 .quote {
@@ -98,10 +151,20 @@ body {
     justify-content: center;
     align-items: center;
     background-color: #E5E7EB;
-    font-size: 36px;
-    weight: 300;
+    margin: 0 auto;
+    padding-top: 48px;
+    padding-bottom: 48px
+}
+
+.quote blockquote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 300;
     color: #1F2937;
-    font-family: roboto, sans-serif
+    font-family: 'roboto', sans-serif;
+    text-align: justify
 }
 
 figcaption {
@@ -109,6 +172,66 @@ figcaption {
 }
 
 .cta {
+    font-family: 'roboto', sans-serif;
+    padding: 60px 20px;
+}
+/* modern design is always just padding wtf */
+
+.cta-container {
+    background-color: #3882f6;
+    color: white;
+    border-radius: 8px;
+    max-width: 950px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 30px 60px
+}
+
+.cta button {
     background-color: #3882F6;
-    font-family: roboto, sans-serif
+    color: white;
+    border: 2 px solid white;
+    padding: 10px 28 px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap
+}
+
+.cta-text h3 {
+    margin: 0 0 4px 0;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'roboto', sans-serif;
+    color: white
+}
+
+.cta-text p {
+    margin: 0;
+    color: #E5E7EB;
+    font-family: 'roboto', sans-serif;
+    font-size: 15px
+}
+
+.cta-container button {
+    background-color: #3882F6;
+    color: white;
+    border: 2px solid white;
+    padding: 10x 24px;
+    border-radius: 8px;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap
+}
+
+footer {
+    text-align: center;
+    background-color: #1F2937;
+    color: white;
+    padding-top: 24px;
+    padding-bottom: 24px
 }

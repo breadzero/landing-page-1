@@ -9,22 +9,28 @@
 </head>
 <body>
     <header class="site-header">
-        <div class="logo">
-            <a href="link" style="text-decoration: none"><img src="images/wolf-3.jpg" alt="Gray-wolf" width=150></a>
-            <!-- don't forget alt description -->
-        </div>
+        <div class="header-container">
 
-    <nav class="main-nav">
-        <ul style="list-style-type: none">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="pages/about.html">About</a></li>
-            <li><a href="pages/contact.html">Contact</a></li>
-        </ul>
-    </nav>
+            <div class="logo">
+                <a href="link" style="text-decoration: none"><img src="images/wolf-3.jpg" alt="Gray-wolf" width=150></a>
+                <!-- don't forget alt description -->
+            </div>
+
+            <nav class="main-nav">
+                <ul style="list-style-type: none">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+        </div>
     </header>
 
     <main>
         <section class="hero">
+            <!-- section class="whatever" makes your page 
+             more accessible than just using div -->
             <div class="hero-content">
                 <div class="hero-text">
                     <h1>This website is awesome</h1>
@@ -32,7 +38,7 @@
                     <button type="button">Sign up</button>
                 </div>
 
-                <img src="images/Gray-wolf.webp" alt="Description 1" width="200">
+                <img src="images/Gray-wolf.webp" alt="Description 1" width="450">
             </div>
         </section>
         
@@ -63,15 +69,20 @@
         </section>
 
         <section class="quote">
-            <blockquote>This is an inspiring quote. ~Inspiring person</blockquote>
+            <blockquote>This is an inspiring quote. And it has extra text to see how it looks. I want this to go onto the next line. ~Inspiring person</blockquote>
         </section>
         
         <section class="cta">
-            <h3>Call to action!</h3>
-            <p>Sign up for our product by clicking button.</p>
-            <button type="submit">Sign up</button>
+            <div class="cta-container">
+                <div class="cta-text">
+                    <h3>Call to action!</h3>
+                    <p>Sign up for our product by clicking button.</p>
+                </div>
+                <button type="submit">Sign up</button>
+            </div>
         </section>
     </main>
+
 
     <footer>Copyright Stupid Internet, LLC</footer>
 </body>
