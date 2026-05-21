@@ -1,0 +1,114 @@
+.main-nav {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+/* Mind the gap! It spaces the words */
+
+.main-nav a {
+    color:white;
+    text-decoration: none
+}
+/* this changed nav text color */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #1F2937;
+}
+
+.hero-content {
+    background-color: #1F2937;
+    padding-top: 1px;
+    color: white;
+    font-family: Roboto, sans-serif;
+    gap: 40px;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between
+}
+/* padding top removed the break between this section and nav, 
+but caused white lines to appear on the edges; margin auto centers the container
+justify content pushed the text left and image right; you also had to make
+the content its own container*/
+
+body {
+    padding: 0;
+    margin: 0
+}
+/* this removed the white line that appeared on the edges */
+
+.hero-content button {
+    background-color: #3882F6;
+    color: white
+}
+
+.hero {
+    padding 50px 20px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction:column;
+    align-items: flex-start;
+    gap:16px
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #F9FAF8
+}
+
+.hero-text p {
+    color: #E5E7Eb;
+    font-size: 18px
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 0 20px
+}
+
+.random-info h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    weight: 900;
+    color: #1F2937;
+    font-family: roboto, sans-serif
+}
+
+.quote {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    font-size: 36px;
+    weight: 300;
+    color: #1F2937;
+    font-family: roboto, sans-serif
+}
+
+figcaption {
+    font-family: roboto, sans-serif;
+}
+
+.cta {
+    background-color: #3882F6;
+    font-family: roboto, sans-serif
+}
